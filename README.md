@@ -378,7 +378,7 @@ ZeroTier creates a virtual local network between computers anywhere in the world
 
 3. Join your network (replace with your network ID):
    ```bash
-   sudo zerotier-cli join 363c67c55a36b926
+   sudo zerotier-cli join networkID
    ```
 
 4. Verify you're connected:
